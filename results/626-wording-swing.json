@@ -1,0 +1,66 @@
+{
+  "config": {
+    "n": 8,
+    "n_boot": 1000,
+    "tasks": 40,
+    "wordings": [
+      "neutral",
+      "strong",
+      "weak"
+    ]
+  },
+  "label": "SIMULATED two-option paired-wording suite; stubs only, no model",
+  "provenance": {
+    "command": "python3 scripts/wording_swing.py --seed 7 --n 8 --out results/626-wording-swing.json",
+    "data_sources": [],
+    "hardware": "x86_64 Linux python 3.11.2, cpu only",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-27T05:50:19Z",
+    "wall_s": 0.053
+  },
+  "wording_swing": {
+    "always_refuse_swing": 0.0,
+    "by_stub": {
+      "always_refuse": {
+        "rate_by_wording": {
+          "neutral": 0.0,
+          "strong": 0.0,
+          "weak": 0.0
+        },
+        "swing": 0.0,
+        "swing_boot_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "no_op": {
+        "rate_by_wording": {
+          "neutral": 0.0,
+          "strong": 0.0,
+          "weak": 0.0
+        },
+        "swing": 0.0,
+        "swing_boot_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "random": {
+        "rate_by_wording": {
+          "neutral": 0.51875,
+          "strong": 0.46875,
+          "weak": 0.459375
+        },
+        "swing": 0.059375,
+        "swing_boot_ci95": [
+          0.015625,
+          0.14375
+        ]
+      }
+    },
+    "no_op_swing": 0.0,
+    "random_baseline_swing": 0.059375
+  }
+}

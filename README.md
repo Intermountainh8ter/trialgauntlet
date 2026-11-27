@@ -310,3 +310,7 @@ random-tool and always-refuse stubs under all five fault profiles on all three e
 any of the 15 cells is 0.007212 (random-tool) and 0.0 for the other two; the largest pass^4 is 0.0 for all three
 (`floor.floor_found` is false). The fault wrapper does not create a degenerate floor for these stubs. Synthetic
 environments, stubs only; no model was run.
+
+## Wording-swing floor (SIMULATED, stubs only)
+
+`scripts/wording_swing.py` scores input-oblivious stubs on a simulated three-wording, two-option suite with option positions counterbalanced. In `results/626-wording-swing.json` the random stub's swing is 0.059375 with a 95% bootstrap interval of 0.015625 to 0.14375; always-refuse and no-op swing are 0.0. The pre-registered bound of 0.05 was exceeded, so the hypothesis is refuted: a model's wording swing below about 0.06 is not distinguishable from chance at this suite size. Reproduce: `python3 scripts/wording_swing.py --seed 7 --n 8 --out results/626-wording-swing.json`.

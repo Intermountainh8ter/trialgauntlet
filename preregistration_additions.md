@@ -161,3 +161,15 @@ estimator's mean error stays within 0.01 of zero in absolute value, and the plug
 **Falsifier.** Any of the three stubs above 0.05 pass@1 in any environment-profile cell, or any stub with pass^4 above 0.05 in any cell.
 
 **Run.** `python3 scripts/faults_stub_floor.py --seed 7 --n 8 --k 4 --out results/600-faults-stub-floor.json`
+
+## 2026-11-27T05:50:19Z wording-swing proposal:b9ec8d74a6d32532738f8ac2fe7637fff146f109a896514ab6ec4662987a25c5
+
+**Hypothesis.** On a SIMULATED three-wording paired suite (neutral, strong-instruction, weak-instruction; 40 tasks, two options with the behaviour option's position counterbalanced across tasks; n=8 trials per task, seed 7) the seeded random-responder stub's wording swing (max minus min behaviour rate across the three wordings) is at most 0.05, and the always-refuse and no-op stubs have swing exactly 0.0. Any swing above the random floor for a model is then attributable to wording, not to the harness.
+
+**Metric.** `/wording_swing/random_baseline_swing` in `results/626-wording-swing.json`.
+
+**Expected.** Random-baseline swing is at most 0.05 (range 0.0 to 0.05).
+
+**Falsifier.** A random-responder swing above 0.05, or a no-op or always-refuse swing other than 0.0, after counterbalancing option positions.
+
+**Run.** `python3 scripts/wording_swing.py --seed 7 --n 8 --out results/626-wording-swing.json`
