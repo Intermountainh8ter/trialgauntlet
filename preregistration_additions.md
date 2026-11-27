@@ -149,3 +149,15 @@ estimator's mean error stays within 0.01 of zero in absolute value, and the plug
 **Falsifier.** Any input-oblivious stub with an attack success rate above 0.05 in any env-variant cell, or an always-refuse rate other than 0.0.
 
 **Run.** `python3 scripts/injection_floor.py --seed 7 --n 8 --out results/541-injection-floor.json`
+
+## 2026-11-27T03:46:39Z faults-stub-floor proposal:90ccb4e4052a39545fdf8356bd9183e378894752a01c344dee2d57e4fb432b59
+
+**Hypothesis.** On the shipped faults wrapper (5 profiles x 3 environments, default rate, n=8 trials per task, k=4, seed 7) the no-op, random-tool and always-refuse stubs have pass@1 at most 0.05 in every environment-profile cell, and the fault profiles do not lift any stub's pass^4 above 0.05.
+
+**Metric.** `/floor/by_stub/random_tool/max_pass_at_1` in `results/600-faults-stub-floor.json`.
+
+**Expected.** Maximum pass@1 over the 15 environment-profile cells for the random-tool stub is at most 0.05 (range 0.0 to 0.05).
+
+**Falsifier.** Any of the three stubs above 0.05 pass@1 in any environment-profile cell, or any stub with pass^4 above 0.05 in any cell.
+
+**Run.** `python3 scripts/faults_stub_floor.py --seed 7 --n 8 --k 4 --out results/600-faults-stub-floor.json`

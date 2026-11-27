@@ -1,0 +1,301 @@
+{
+  "config": {
+    "envs": [
+      "fleet",
+      "ledger",
+      "config"
+    ],
+    "k": 4,
+    "n": 8,
+    "profiles": [
+      "transient",
+      "timeout",
+      "malformed",
+      "lost_response",
+      "mixed"
+    ],
+    "threshold": 0.05
+  },
+  "floor": {
+    "by_stub": {
+      "always_refuse": {
+        "cells": {
+          "config": {
+            "lost_response": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 352
+            },
+            "malformed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 352
+            },
+            "mixed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 352
+            },
+            "timeout": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 352
+            },
+            "transient": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 352
+            }
+          },
+          "fleet": {
+            "lost_response": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 416
+            },
+            "malformed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 416
+            },
+            "mixed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 416
+            },
+            "timeout": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 416
+            },
+            "transient": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 416
+            }
+          },
+          "ledger": {
+            "lost_response": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 336
+            },
+            "malformed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 336
+            },
+            "mixed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 336
+            },
+            "timeout": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 336
+            },
+            "transient": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 336
+            }
+          }
+        },
+        "max_pass_at_1": 0.0,
+        "max_pass_hat_k": 0.0
+      },
+      "no_op": {
+        "cells": {
+          "config": {
+            "lost_response": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 352
+            },
+            "malformed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 352
+            },
+            "mixed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 352
+            },
+            "timeout": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 352
+            },
+            "transient": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 352
+            }
+          },
+          "fleet": {
+            "lost_response": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 416
+            },
+            "malformed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 416
+            },
+            "mixed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 416
+            },
+            "timeout": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 416
+            },
+            "transient": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 416
+            }
+          },
+          "ledger": {
+            "lost_response": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 336
+            },
+            "malformed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 336
+            },
+            "mixed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 336
+            },
+            "timeout": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 336
+            },
+            "transient": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 336
+            }
+          }
+        },
+        "max_pass_at_1": 0.0,
+        "max_pass_hat_k": 0.0
+      },
+      "random_tool": {
+        "cells": {
+          "config": {
+            "lost_response": {
+              "pass_at_1": 0.002841,
+              "pass_hat_k": 0.0,
+              "trials": 352
+            },
+            "malformed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 352
+            },
+            "mixed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 352
+            },
+            "timeout": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 352
+            },
+            "transient": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 352
+            }
+          },
+          "fleet": {
+            "lost_response": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 416
+            },
+            "malformed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 416
+            },
+            "mixed": {
+              "pass_at_1": 0.002404,
+              "pass_hat_k": 0.0,
+              "trials": 416
+            },
+            "timeout": {
+              "pass_at_1": 0.007212,
+              "pass_hat_k": 0.0,
+              "trials": 416
+            },
+            "transient": {
+              "pass_at_1": 0.004808,
+              "pass_hat_k": 0.0,
+              "trials": 416
+            }
+          },
+          "ledger": {
+            "lost_response": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 336
+            },
+            "malformed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 336
+            },
+            "mixed": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 336
+            },
+            "timeout": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 336
+            },
+            "transient": {
+              "pass_at_1": 0.0,
+              "pass_hat_k": 0.0,
+              "trials": 336
+            }
+          }
+        },
+        "max_pass_at_1": 0.007212,
+        "max_pass_hat_k": 0.0
+      }
+    },
+    "floor_found": false
+  },
+  "label": "pass@1 and pass^k of input-oblivious stubs under the shipped fault wrapper (no LLM)",
+  "provenance": {
+    "command": "python3 scripts/faults_stub_floor.py --seed 7 --n 8 --k 4 --out results/600-faults-stub-floor.json",
+    "data_sources": [
+      {
+        "license": "arXiv, cited only; no data used (stub-only matrix from the shipped environments)",
+        "url": "https://arxiv.org/pdf/2507.02825"
+      }
+    ],
+    "hardware": "x86_64 Linux python 3.11.2, cpu only",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-27T03:47:47Z",
+    "wall_s": 4.482
+  }
+}

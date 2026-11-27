@@ -302,3 +302,11 @@ seeded random-tool baseline's pass^k from a SIMULATED tier-dependent noisy oracl
 environment executed for the oracle). At k=8 the oracle's pass^8 is 0.308469, the random baseline's is 0.0, and
 the gap is 0.308469 (task-level bootstrap 95% CI 0.259541 to 0.35766). The random baseline does not move the
 headline table in this setup; this says nothing about any real model.
+
+## Fault-profile floor of the input-oblivious stubs
+
+`python3 scripts/faults_stub_floor.py --seed 7 --n 8 --k 4 --out results/600-faults-stub-floor.json` runs the no-op,
+random-tool and always-refuse stubs under all five fault profiles on all three environments. The largest pass@1 in
+any of the 15 cells is 0.007212 (random-tool) and 0.0 for the other two; the largest pass^4 is 0.0 for all three
+(`floor.floor_found` is false). The fault wrapper does not create a degenerate floor for these stubs. Synthetic
+environments, stubs only; no model was run.
