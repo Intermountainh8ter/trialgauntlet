@@ -1,0 +1,233 @@
+{
+  "config": {
+    "bootstrap": 1000,
+    "k_max": 16,
+    "n": 32,
+    "none_value": 17,
+    "tasks": 200
+  },
+  "floor": {
+    "crossover_k": 17,
+    "curve": {
+      "k1": {
+        "overlap": false,
+        "random": {
+          "hi": 0.521719,
+          "lo": 0.497031,
+          "mean": 0.509687
+        },
+        "skilled": {
+          "hi": 0.71125,
+          "lo": 0.666094,
+          "mean": 0.69
+        }
+      },
+      "k10": {
+        "overlap": false,
+        "random": {
+          "hi": 0.001426,
+          "lo": 0.000735,
+          "mean": 0.001041
+        },
+        "skilled": {
+          "hi": 0.095571,
+          "lo": 0.055292,
+          "mean": 0.074387
+        }
+      },
+      "k11": {
+        "overlap": false,
+        "random": {
+          "hi": 0.000716,
+          "lo": 0.000334,
+          "mean": 0.000502
+        },
+        "skilled": {
+          "hi": 0.081363,
+          "lo": 0.04512,
+          "mean": 0.062095
+        }
+      },
+      "k12": {
+        "overlap": false,
+        "random": {
+          "hi": 0.000349,
+          "lo": 0.000146,
+          "mean": 0.000238
+        },
+        "skilled": {
+          "hi": 0.070416,
+          "lo": 0.03713,
+          "mean": 0.052284
+        }
+      },
+      "k13": {
+        "overlap": false,
+        "random": {
+          "hi": 0.000171,
+          "lo": 6e-05,
+          "mean": 0.00011
+        },
+        "skilled": {
+          "hi": 0.062508,
+          "lo": 0.029954,
+          "mean": 0.044377
+        }
+      },
+      "k14": {
+        "overlap": false,
+        "random": {
+          "hi": 7.9e-05,
+          "lo": 2.5e-05,
+          "mean": 4.9e-05
+        },
+        "skilled": {
+          "hi": 0.054708,
+          "lo": 0.023852,
+          "mean": 0.037946
+        }
+      },
+      "k15": {
+        "overlap": false,
+        "random": {
+          "hi": 3.6e-05,
+          "lo": 1e-05,
+          "mean": 2.1e-05
+        },
+        "skilled": {
+          "hi": 0.04998,
+          "lo": 0.019994,
+          "mean": 0.032671
+        }
+      },
+      "k16": {
+        "overlap": false,
+        "random": {
+          "hi": 1.6e-05,
+          "lo": 3e-06,
+          "mean": 9e-06
+        },
+        "skilled": {
+          "hi": 0.043678,
+          "lo": 0.016167,
+          "mean": 0.02831
+        }
+      },
+      "k2": {
+        "overlap": false,
+        "random": {
+          "hi": 0.270887,
+          "lo": 0.247117,
+          "mean": 0.259516
+        },
+        "skilled": {
+          "hi": 0.52504,
+          "lo": 0.467288,
+          "mean": 0.495585
+        }
+      },
+      "k3": {
+        "overlap": false,
+        "random": {
+          "hi": 0.141762,
+          "lo": 0.12258,
+          "mean": 0.131984
+        },
+        "skilled": {
+          "hi": 0.396684,
+          "lo": 0.336059,
+          "mean": 0.367189
+        }
+      },
+      "k4": {
+        "overlap": false,
+        "random": {
+          "hi": 0.073347,
+          "lo": 0.060773,
+          "mean": 0.067015
+        },
+        "skilled": {
+          "hi": 0.309273,
+          "lo": 0.249913,
+          "mean": 0.278792
+        }
+      },
+      "k5": {
+        "overlap": false,
+        "random": {
+          "hi": 0.038265,
+          "lo": 0.029768,
+          "mean": 0.033945
+        },
+        "skilled": {
+          "hi": 0.245699,
+          "lo": 0.187461,
+          "mean": 0.215918
+        }
+      },
+      "k6": {
+        "overlap": false,
+        "random": {
+          "hi": 0.019914,
+          "lo": 0.014449,
+          "mean": 0.017135
+        },
+        "skilled": {
+          "hi": 0.198004,
+          "lo": 0.144996,
+          "mean": 0.170034
+        }
+      },
+      "k7": {
+        "overlap": false,
+        "random": {
+          "hi": 0.010461,
+          "lo": 0.007009,
+          "mean": 0.008608
+        },
+        "skilled": {
+          "hi": 0.163038,
+          "lo": 0.113989,
+          "mean": 0.135843
+        }
+      },
+      "k8": {
+        "overlap": false,
+        "random": {
+          "hi": 0.005344,
+          "lo": 0.003335,
+          "mean": 0.004297
+        },
+        "skilled": {
+          "hi": 0.134282,
+          "lo": 0.087821,
+          "mean": 0.109916
+        }
+      },
+      "k9": {
+        "overlap": false,
+        "random": {
+          "hi": 0.002739,
+          "lo": 0.001602,
+          "mean": 0.002127
+        },
+        "skilled": {
+          "hi": 0.112259,
+          "lo": 0.070464,
+          "mean": 0.089958
+        }
+      }
+    }
+  },
+  "label": "SIMULATED skilled Beta(7,3) responder vs random responder; pass^k bootstrap intervals, no model",
+  "provenance": {
+    "command": "python3 scripts/crossover_floor.py --seed 7 --n 32 --k-max 16 --out results/852-crossover-floor.json",
+    "data_sources": [],
+    "hardware": "x86_64 Linux python 3.11.2, cpu only",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T05:39:48Z",
+    "wall_s": 1.593
+  }
+}

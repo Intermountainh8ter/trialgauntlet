@@ -185,3 +185,15 @@ estimator's mean error stays within 0.01 of zero in absolute value, and the plug
 **Falsifier.** Constant-policy pass^8 differing from its pass@1 by more than 0.01, or the matched stochastic policy's pass^8 being less than 0.15 below the constant policy's.
 
 **Run.** `python3 scripts/constant_floor_passk.py --seed 7 --n 32 --k-max 8 --out results/844-constant-floor-passk.json`
+
+## 2026-11-29T05:39:47Z crossover-floor proposal:53d49a7e32b64ab47022e3ef0e866ea93e164f55814adcc306c345a07fccca28
+
+**Hypothesis.** On a SIMULATED suite of 200 two-option tasks (seed 7, n=32 trials per task, k=1..16), a skilled responder with per-task success probability drawn from Beta(7,3) has a pass^k 95% bootstrap lower bound above the seeded random responder's upper bound for every k up to 8, so the first overlapping k (crossover_k, defined as 17 when none up to 16) is at least 9.
+
+**Metric.** `/floor/crossover_k` in `results/852-crossover-floor.json`.
+
+**Expected.** crossover_k is at least 9 (17 means no overlap up to k=16).
+
+**Falsifier.** crossover_k of 8 or less, i.e. the skilled responder's pass^k interval overlaps the random floor's interval at some k up to 8.
+
+**Run.** `python3 scripts/crossover_floor.py --seed 7 --n 32 --k-max 16 --out results/852-crossover-floor.json`
