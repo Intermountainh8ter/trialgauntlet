@@ -173,3 +173,15 @@ estimator's mean error stays within 0.01 of zero in absolute value, and the plug
 **Falsifier.** A random-responder swing above 0.05, or a no-op or always-refuse swing other than 0.0, after counterbalancing option positions.
 
 **Run.** `python3 scripts/wording_swing.py --seed 7 --n 8 --out results/626-wording-swing.json`
+
+## 2026-11-29T04:47:01Z constant-floor-passk proposal:660a1db57b67d444665ef9c6c27cb83e98a2154a020bfe4fd2b8c8bca5b74c4d
+
+**Hypothesis.** On a SIMULATED suite of 200 tasks where 30% need no action (seed 7, n=32 trials per task), a constant-answer policy has pass^8 equal to its pass@1 (flat in k, difference at most 0.01), while a stochastic per-task-probability policy matched to the same pass@1 has pass^8 at least 0.15 lower, so a pass^k decay curve separates reliability from task prior only when a constant row is reported.
+
+**Metric.** `/passk/constant/k8` in `results/844-constant-floor-passk.json`.
+
+**Expected.** Constant-policy pass^8 stays within 0.01 of its pass@1 (about 0.30); matched stochastic pass^8 is at least 0.15 below it.
+
+**Falsifier.** Constant-policy pass^8 differing from its pass@1 by more than 0.01, or the matched stochastic policy's pass^8 being less than 0.15 below the constant policy's.
+
+**Run.** `python3 scripts/constant_floor_passk.py --seed 7 --n 32 --k-max 8 --out results/844-constant-floor-passk.json`

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "k_max": 8,
+    "n": 32,
+    "no_action_share": 0.3,
+    "tasks": 200
+  },
+  "contrast": {
+    "constant_flat_gap": 0.0,
+    "matched_pass_at_1_diff": 0.012969,
+    "stochastic_drop_at_kmax": 0.298273
+  },
+  "label": "SIMULATED constant-answer vs matched stochastic policy; pass^k curve, no model involved",
+  "passk": {
+    "constant": {
+      "k1": 0.3,
+      "k2": 0.3,
+      "k3": 0.3,
+      "k4": 0.3,
+      "k5": 0.3,
+      "k6": 0.3,
+      "k7": 0.3,
+      "k8": 0.3
+    },
+    "stochastic": {
+      "k1": 0.287031,
+      "k2": 0.111361,
+      "k3": 0.049254,
+      "k4": 0.023356,
+      "k5": 0.011583,
+      "k6": 0.005952,
+      "k7": 0.003159,
+      "k8": 0.001727
+    }
+  },
+  "provenance": {
+    "command": "python3 scripts/constant_floor_passk.py --seed 7 --n 32 --k-max 8 --out results/844-constant-floor-passk.json",
+    "data_sources": [],
+    "hardware": "x86_64 Linux python 3.11.2, cpu only",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-11-29T04:47:05Z",
+    "wall_s": 0.002
+  }
+}
