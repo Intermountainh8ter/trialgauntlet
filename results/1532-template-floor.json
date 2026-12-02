@@ -1,0 +1,34 @@
+{
+  "config": {
+    "k": 4,
+    "n": 8,
+    "p_success": 0.5,
+    "tasks": 40
+  },
+  "label": "SIMULATED template-oblivious random responder under baseline and no-op templates; no model involved",
+  "provenance": {
+    "command": "python3 scripts/template_floor.py --seed 7 --n 8 --k 4 --tasks 40 --out results/1532-template-floor.json",
+    "data_sources": [],
+    "hardware": "x86_64 Linux python 3.11.2, cpu only",
+    "seeds": [
+      7
+    ],
+    "started_at": "2026-12-02T07:19:46Z",
+    "wall_s": 0.002
+  },
+  "template_floor": {
+    "baseline_template": {
+      "pass_hat_k": 0.088214
+    },
+    "noop_template": {
+      "pass_hat_k": 0.103929,
+      "pass_hat_k_abs_diff": 0.015714
+    },
+    "replicate_noise": {
+      "max_abs_dev_from_mean": 0.025929,
+      "mean_pass_hat_k": 0.057714,
+      "replicates": 20,
+      "sd_pass_hat_k": 0.014055
+    }
+  }
+}

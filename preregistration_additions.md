@@ -197,3 +197,15 @@ estimator's mean error stays within 0.01 of zero in absolute value, and the plug
 **Falsifier.** crossover_k of 8 or less, i.e. the skilled responder's pass^k interval overlaps the random floor's interval at some k up to 8.
 
 **Run.** `python3 scripts/crossover_floor.py --seed 7 --n 32 --k-max 16 --out results/852-crossover-floor.json`
+
+## 2026-12-02T07:19:46Z template-floor proposal:83af2d51e94d6832c80d70a7020b0acffebb1ae095fa3b260f33f71fee6b9b08
+
+**Hypothesis.** On a SIMULATED 40-task set with n=8 trials per task and k=4 (seed 7), a template-oblivious random responder (per-trial success probability 0.5) has an absolute pass^4 difference between the baseline template and a no-op (byte-identical) template of at most 0.05, so any larger template effect on a real model is not harness noise.
+
+**Metric.** `/template_floor/noop_template/pass_hat_k_abs_diff` in `results/1532-template-floor.json`.
+
+**Expected.** Absolute pass^4 difference between baseline and no-op template is between 0.0 and 0.05.
+
+**Falsifier.** An absolute pass^4 difference above 0.05 between the baseline and no-op template rows for the template-oblivious random responder.
+
+**Run.** `python3 scripts/template_floor.py --seed 7 --n 8 --k 4 --tasks 40 --out results/1532-template-floor.json`
